@@ -1,0 +1,29 @@
+{
+  "name": "clase_03_grupo_b",
+  "version": "1.0.0",
+  "description": "Breve descripción del proyecto y su objetivo.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon ./src/index",
+    "start": "node ./src/index"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hernandw/clase-03-modulo-6-grupo-B.git"
+  },
+  "keywords": [],
+  "author": "Williams Hernandez",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hernandw/clase-03-modulo-6-grupo-B/issues"
+  },
+  "homepage": "https://github.com/hernandw/clase-03-modulo-6-grupo-B#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1",
+    "nodemon": "^3.1.14"
+  }
+}
