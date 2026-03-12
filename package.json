@@ -4,8 +4,8 @@
   "description": "Breve descripción del proyecto y su objetivo.",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon ./src/index",
-    "start": "node ./src/index"
+    "dev": "nodemon --env-file=.env ./src/index",
+    "start": "node --watch --env-file=.env  ./src/index"
   },
   "repository": {
     "type": "git",
@@ -23,7 +23,6 @@
     "express": "^5.2.1"
   },
   "devDependencies": {
-    "dotenv": "^17.3.1",
     "nodemon": "^3.1.14"
   }
 }
