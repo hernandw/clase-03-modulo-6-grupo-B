@@ -22,4 +22,12 @@ const getProducts = (req, res) => {
   res.json(products);
 };
 
-export { home, about, contact, getUsers, getProducts };
+const addProduct = (req, res)=>{
+  res.send('Producto agregado con éxito')
+}
+
+const addUser = (req, res)=>{
+  res.send('Usuario agregado con éxito')
+}
+
+export { home, about, contact, getUsers, getProducts, addProduct, addUser };
