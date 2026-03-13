@@ -7,6 +7,9 @@ const app = express()
 const PORT = process.env.PORT || 3005
 
 
+//middlewares
+app.use(express.json())
+
 //rutas
 app.use('/', userRouter)
 
